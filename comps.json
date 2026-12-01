@@ -1,14 +1,14 @@
 {
  "Arc'teryx Alpha SV": {
-  "fetched": "2026-11-29T15:27:37.982948+00:00",
+  "fetched": "2026-12-01T23:30:07.418561+00:00",
   "stats": {
    "all": {
-    "median": 635.0,
-    "n": 155
+    "median": 627.88,
+    "n": 156
    },
    "men": {
-    "median": 640.0,
-    "n": 97
+    "median": 635.0,
+    "n": 99
    },
    "women": {
     "median": 589.5,
@@ -98,15 +98,15 @@
   }
  },
  "Carhartt vintage, no model named": {
-  "fetched": "2026-11-30T14:24:30.071189+00:00",
+  "fetched": "2026-12-01T23:30:07.418561+00:00",
   "stats": {
    "all": {
-    "median": 146.5,
-    "n": 124
+    "median": 149.99,
+    "n": 119
    },
    "men": {
-    "median": 160.93,
-    "n": 56
+    "median": 161.94,
+    "n": 52
    }
   }
  },
