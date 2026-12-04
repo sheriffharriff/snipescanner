@@ -98,15 +98,15 @@
   }
  },
  "Carhartt vintage, no model named": {
-  "fetched": "2026-12-01T23:30:07.418561+00:00",
+  "fetched": "2026-12-04T10:07:21.044959+00:00",
   "stats": {
    "all": {
-    "median": 149.99,
-    "n": 119
+    "median": 140.0,
+    "n": 118
    },
    "men": {
-    "median": 161.94,
-    "n": 52
+    "median": 149.95,
+    "n": 58
    }
   }
  },
