@@ -85,15 +85,19 @@
   }
  },
  "Carhartt Detroit jacket": {
-  "fetched": "2026-12-12T19:28:07.971883+00:00",
+  "fetched": "2026-12-13T23:45:07.611203+00:00",
   "stats": {
    "all": {
-    "median": 270.0,
+    "median": 287.0,
     "n": 159
    },
    "men": {
-    "median": 290.94,
-    "n": 80
+    "median": 300.0,
+    "n": 85
+   },
+   "women": {
+    "median": 299.99,
+    "n": 1
    }
   }
  },
