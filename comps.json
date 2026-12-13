@@ -68,19 +68,19 @@
   }
  },
  "Arc'teryx no model named": {
-  "fetched": "2026-11-29T15:27:37.982948+00:00",
+  "fetched": "2026-12-13T08:07:39.074567+00:00",
   "stats": {
    "all": {
-    "median": 313.0,
-    "n": 73
+    "median": 258.28,
+    "n": 80
    },
    "men": {
-    "median": 322.5,
-    "n": 58
+    "median": 249.99,
+    "n": 61
    },
    "women": {
-    "median": 245.0,
-    "n": 9
+    "median": 240.0,
+    "n": 7
    }
   }
  },
@@ -98,15 +98,15 @@
   }
  },
  "Carhartt vintage, no model named": {
-  "fetched": "2026-12-12T03:58:29.134777+00:00",
+  "fetched": "2026-12-13T08:07:39.074567+00:00",
   "stats": {
    "all": {
-    "median": 130.5,
-    "n": 124
+    "median": 135.98,
+    "n": 135
    },
    "men": {
-    "median": 132.5,
-    "n": 64
+    "median": 140.0,
+    "n": 65
    }
   }
  },
