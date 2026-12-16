@@ -68,18 +68,18 @@
   }
  },
  "Arc'teryx no model named": {
-  "fetched": "2026-12-14T11:02:24.878924+00:00",
+  "fetched": "2026-12-16T22:38:27.542401+00:00",
   "stats": {
    "all": {
-    "median": 259.0,
-    "n": 81
+    "median": 270.0,
+    "n": 79
    },
    "men": {
-    "median": 250.0,
-    "n": 59
+    "median": 287.99,
+    "n": 61
    },
    "women": {
-    "median": 274.5,
+    "median": 200.0,
     "n": 10
    }
   }
