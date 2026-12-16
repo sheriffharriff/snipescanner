@@ -1,14 +1,14 @@
 {
  "Arc'teryx Alpha SV": {
-  "fetched": "2026-12-14T11:02:24.878924+00:00",
+  "fetched": "2026-12-16T03:55:48.011536+00:00",
   "stats": {
    "all": {
-    "median": 618.92,
+    "median": 627.5,
     "n": 154
    },
    "men": {
-    "median": 645.0,
-    "n": 98
+    "median": 655.0,
+    "n": 99
    },
    "women": {
     "median": 600.0,
@@ -98,32 +98,32 @@
   }
  },
  "Carhartt vintage, no model named": {
-  "fetched": "2026-12-14T11:02:24.878924+00:00",
+  "fetched": "2026-12-16T03:55:48.011536+00:00",
   "stats": {
    "all": {
-    "median": 129.99,
-    "n": 129
+    "median": 129.49,
+    "n": 124
    },
    "men": {
-    "median": 131.91,
-    "n": 67
+    "median": 134.0,
+    "n": 57
    }
   }
  },
  "Patagonia Retro-X": {
-  "fetched": "2026-12-14T11:02:24.878924+00:00",
+  "fetched": "2026-12-16T03:55:48.011536+00:00",
   "stats": {
    "all": {
-    "median": 137.98,
-    "n": 189
+    "median": 146.59,
+    "n": 182
    },
    "men": {
-    "median": 145.5,
+    "median": 149.48,
     "n": 128
    },
    "women": {
-    "median": 101.99,
-    "n": 23
+    "median": 121.92,
+    "n": 21
    }
   }
  }
